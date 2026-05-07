@@ -1,0 +1,19 @@
+name: ml
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - scipy
+  - opencv
+  - tqdm
+  - matplotlib
+  - scikit-learn
+  - pandas
+  - pytorch::pytorch
+  - pytorch::torchvision
+  - pytorch::torchaudio
